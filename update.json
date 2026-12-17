@@ -7,9 +7,9 @@
     "notes": "Updates now arrive by themselves: checked when the app opens and every 10 minutes in the background."
   },
   "windows": {
-    "version": "90.2",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/afe04547f079ca87aba28f23103eb731f12f1cdf/windows/Autoclicker.exe",
-    "sha256": "db597af642852b6b2ab15cdc83f56640aada1cc6d923a3751f11dc99a00a6ef3",
-    "notes": "Updates now install by themselves: checked at start and every 10 minutes, installed when the clicker is stopped."
+    "version": "90.3",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/4fcdd392195d49577f56b1ee28943124c3db19ad/windows/Autoclicker.exe",
+    "sha256": "a176f46aec278904924110f38fccd42acbae8cee70baeb0a23edd2b239d48c46",
+    "notes": "Same as Android 2.8: six themes that look nothing alike (paper, green code, night sky, retro sunset, icy bubbles, neon), and the mini overlay gets a mode blade, a close button and a shrink-to-dot arrow."
   }
 }
