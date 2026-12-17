@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 19,
-    "versionName": "3.7",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/8227d319ae264e774b9d2251e6b0c06dc7fbc25a/android/Autoclicker.apk",
-    "sha256": "0c92e8286c7d291dff05f5837c3ee7aec764ab5bcf31764487ccb008b62ae31c",
-    "notes": "Zoom and drag the selected picture on the Image page to choose exactly what is searched for. Scan rate per second is now on the Image page and in the mini HUD for image search."
+    "versionCode": 20,
+    "versionName": "3.8",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/7c18617c5378bda66f11c3c4db7473f68c7e210c/android/Autoclicker.apk",
+    "sha256": "c6dcc25f8a394d330c07082ab1323826db885e9982315bad0376aecd20cfb1c7",
+    "notes": "One Speed slider on the Main page for every mode that has a speed (clicks or scans per second). It glows and heats up the faster you set it."
   },
   "windows": {
-    "version": "91.1",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/8227d319ae264e774b9d2251e6b0c06dc7fbc25a/windows/Autoclicker.exe",
-    "sha256": "504a0c2417ddcc25ecc40eba35b07fd390466004ae6ddefcab0f38f4039ff53e",
-    "notes": "Zoom and drag the selected picture on the Image page to choose exactly what is searched for. Scan rate per second is now on the Image page and in the mini HUD for image search."
+    "version": "91.2",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/7c18617c5378bda66f11c3c4db7473f68c7e210c/windows/Autoclicker.exe",
+    "sha256": "1a9e2d17ece47780978f5bb1b2d166dd9effa3c4b274403ee6e164c6ea2d4c20",
+    "notes": "One Speed slider on the Main page for every mode that has a speed (clicks or scans per second). It glows and heats up the faster you set it."
   }
 }
