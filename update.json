@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 20,
-    "versionName": "3.8",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/7c18617c5378bda66f11c3c4db7473f68c7e210c/android/Autoclicker.apk",
-    "sha256": "c6dcc25f8a394d330c07082ab1323826db885e9982315bad0376aecd20cfb1c7",
-    "notes": "One Speed slider on the Main page for every mode that has a speed (clicks or scans per second). It glows and heats up the faster you set it."
+    "versionCode": 21,
+    "versionName": "3.9",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/07b571e7a9de32eef58ad8c76b8d7238d1323870/android/Autoclicker.apk",
+    "sha256": "7c4fa45b33739ab1b6ab05ac71836633be7441a38679c7b3202acd39b3fb5771",
+    "notes": "Keyboard, Mouse and Special keys now have their own set-up page in the menu, like the other modes."
   },
   "windows": {
-    "version": "91.2",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/7c18617c5378bda66f11c3c4db7473f68c7e210c/windows/Autoclicker.exe",
-    "sha256": "1a9e2d17ece47780978f5bb1b2d166dd9effa3c4b274403ee6e164c6ea2d4c20",
-    "notes": "One Speed slider on the Main page for every mode that has a speed (clicks or scans per second). It glows and heats up the faster you set it."
+    "version": "91.3",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/07b571e7a9de32eef58ad8c76b8d7238d1323870/windows/Autoclicker.exe",
+    "sha256": "2a2fd7a0048b68b3fcd7dcec88d73aa2d4f830847c39f295eaebf9125c3b5e9a",
+    "notes": "Keyboard, Mouse and Special keys now have their own set-up page in the menu, like the other modes."
   }
 }
