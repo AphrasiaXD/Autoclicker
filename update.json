@@ -1,10 +1,10 @@
 {
   "android": {
-    "versionCode": 9,
-    "versionName": "2.7",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/main/android/Autoclicker.apk?v=9",
-    "sha256": "b93ac35a0735e2889965a8791c5f09ea4b6468840b956c9d693c369696750255",
-    "notes": "The mini overlay now has an expanding blade: tap it to pick the action type, start/stop, or open the app."
+    "versionCode": 10,
+    "versionName": "2.8",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/main/android/Autoclicker.apk?v=10",
+    "sha256": "04b7615649665eb377463f62ce0a50ee1b20fd15d90873ef5dc8b46895115828",
+    "notes": "Six themes that look nothing alike (paper, green code, night sky, retro sunset, icy bubbles, neon). Colours now apply by themselves and stay. Mini overlay: X to close, arrow to shrink it to a running dot."
   },
   "windows": {
     "version": "90.1",
