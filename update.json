@@ -1,10 +1,10 @@
 {
   "android": {
-    "versionCode": 7,
-    "versionName": "2.5",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/main/android/Autoclicker.apk?v=7",
-    "sha256": "80679fc38e53b67bd77b674698bf981691a6d2ac73484844cdd31acd5db5cb27",
-    "notes": "Adds in-app updates."
+    "versionCode": 8,
+    "versionName": "2.6",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/main/android/Autoclicker.apk?v=8",
+    "sha256": "16a20f40330583369f2541ca58117e01dab1e180275d2c46cb599a482b20c0e6",
+    "notes": "Removed the 'What is different from the PC' text from About."
   },
   "windows": {
     "version": "90.1",
