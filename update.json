@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 11,
-    "versionName": "2.9",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/5f5998a21d59780a9cb7f56897dabbe68931c67b/android/Autoclicker.apk",
-    "sha256": "6a7a64a7a5e8ba39c74f42018d4bc03ac886bef80a2b34dad44897c92d1d1efd",
-    "notes": "Updates now arrive by themselves: checked when the app opens and every 10 minutes in the background."
+    "versionCode": 12,
+    "versionName": "3.0",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/9f7bf6626e194f69980898edc27624f4991b63ea/android/Autoclicker.apk",
+    "sha256": "136b1b0dbadf9d4d6dc94e5ad51142d0c82119de2022acc853a65f72786fc75d",
+    "notes": "Mini overlay: a SETUP tab to change the settings of the chosen type (speed, tolerance, button, pick colour/picture/spot, rounds, random timing and more). The shrink arrow is now on the far left, and the small version shows only play/pause and X."
   },
   "windows": {
-    "version": "90.3",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/4fcdd392195d49577f56b1ee28943124c3db19ad/windows/Autoclicker.exe",
-    "sha256": "a176f46aec278904924110f38fccd42acbae8cee70baeb0a23edd2b239d48c46",
-    "notes": "Same as Android 2.8: six themes that look nothing alike (paper, green code, night sky, retro sunset, icy bubbles, neon), and the mini overlay gets a mode blade, a close button and a shrink-to-dot arrow."
+    "version": "90.4",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/9f7bf6626e194f69980898edc27624f4991b63ea/windows/Autoclicker.exe",
+    "sha256": "ee4ebe2d8d6f2ff959d60fd7660fd16de901e01dd90e839d8af626ff5b2bebef",
+    "notes": "Mini overlay: a SETUP tab to change the settings of the chosen type (speed, tolerance, button, pick colour/picture/spot, rounds, random timing and more). The shrink arrow is now on the far left, and the small version shows only play/pause and X."
   }
 }
