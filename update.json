@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 13,
-    "versionName": "3.1",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/352eadc0ea1c8f193e36749a10a5a67fb272891f/android/Autoclicker.apk",
-    "sha256": "459b1290cff92f6be48336f9db4bf883957c78f2c47297c44a6e68a2c37e7446",
-    "notes": "Updates now have their own Version page in the menu. On the phone you can also swipe from left to right to open the menu."
+    "versionCode": 14,
+    "versionName": "3.2",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/b54932c55bc5759648fbc28ae68f92249f860204/android/Autoclicker.apk",
+    "sha256": "95b8a0825f631eaf6a7bd2d3ef780be76d3e9405893084d95dd7e14ffcfa756e",
+    "notes": "Your chosen colour is now used everywhere: backgrounds, borders, text tints, gradients, the logo and the theme scenes follow it, and switching theme keeps your colour."
   },
   "windows": {
-    "version": "90.5",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/352eadc0ea1c8f193e36749a10a5a67fb272891f/windows/Autoclicker.exe",
-    "sha256": "13ecee87cad998247bd1bbfd5c7f503294ccd7c9e617e08f04f135c0217ae7f7",
-    "notes": "Updates now have their own Version page in the menu. On the phone you can also swipe from left to right to open the menu."
+    "version": "90.6",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/b54932c55bc5759648fbc28ae68f92249f860204/windows/Autoclicker.exe",
+    "sha256": "99e5edcc4ee582143829e3dad8a64c47fda67ef2cd16e2473288ee276fca53c6",
+    "notes": "Your chosen colour is now used everywhere: backgrounds, borders, text tints, gradients, the logo and the theme scenes follow it, and switching theme keeps your colour."
   }
 }
