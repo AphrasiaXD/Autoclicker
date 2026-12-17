@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 23,
-    "versionName": "4.1",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/5ec76df4df82bb281d1aaf8161bb5547a986dbbc/android/Autoclicker.apk",
-    "sha256": "ff40416430cc6ffe931f57f0da6a6b906e01bf10318881adb21b64e79ab3a540",
-    "notes": "Image page: all pictures are now in one list (Pictures and rules) starting at picture 1, each with its action and Only if rule."
+    "versionCode": 24,
+    "versionName": "4.2",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/4ee4ff84dbaaca396e0fa43d6ed374611f6c8578/android/Autoclicker.apk",
+    "sha256": "a41df6184b197e25e6293e024a78ccc699962f6abb836e37186a7279a0523c37",
+    "notes": "Live green/red dot per picture, ring where it clicks (Options), start check for missing things, info tips, Undo after removing, quick profile switch on Main and in the mini HUD, one-line summary under Start."
   },
   "windows": {
-    "version": "91.5",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/5ec76df4df82bb281d1aaf8161bb5547a986dbbc/windows/Autoclicker.exe",
-    "sha256": "f38c42b0f82ad8a57078926cc5ae9a2dda2d8f8f82ac7646ce33466ab2d7948f",
-    "notes": "Image page: all pictures are now in one list (Pictures and rules) starting at picture 1, each with its action and Only if rule."
+    "version": "91.6",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/4ee4ff84dbaaca396e0fa43d6ed374611f6c8578/windows/Autoclicker.exe",
+    "sha256": "0933003db5efff3bb7eb831dde442f00342a65087d875353cc22e008a1b353a1",
+    "notes": "Live green/red dot per picture, ring where it clicks (Options), start check for missing things, info tips, Undo after removing, quick profile switch on Main and in the mini HUD, one-line summary under Start."
   }
 }
