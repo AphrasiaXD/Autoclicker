@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 15,
-    "versionName": "3.3",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/6035de11865cd3de617b739fc8a1150bd5a2633c/android/Autoclicker.apk",
-    "sha256": "d93bdf7f9a681ebd2c9dc06f19e7e0d142221d8080b5fe0c5b982e220ed55f23",
-    "notes": "Cleaner screens: removed the extra explanation texts (About tip, update info, page subtitles on Main/Options/Profiles/Appearance, background tint and theme descriptions, and the Start tip)."
+    "versionCode": 16,
+    "versionName": "3.4",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/54c68ffe432086621058a16bea4719ae72662be9/android/Autoclicker.apk",
+    "sha256": "a458478b35b98e34c4689c2f98070439a519ed0372eddb8dc761305917c2fe35",
+    "notes": "Image search finds pictures much more reliably: the plain background around a shape (like the corners of a square snip around a circle) is ignored, and a few changed pixels no longer spoil a match. Pictures you already captured get this too."
   },
   "windows": {
-    "version": "90.7",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/6035de11865cd3de617b739fc8a1150bd5a2633c/windows/Autoclicker.exe",
-    "sha256": "639495740b9aa46abbdc2ba759e2532dcd8183d873330e930caeffb12a82503a",
-    "notes": "Cleaner screens: removed the extra explanation texts (About tip, update info, page subtitles on Main/Options/Profiles/Appearance, background tint and theme descriptions, and the Start tip)."
+    "version": "90.8",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/54c68ffe432086621058a16bea4719ae72662be9/windows/Autoclicker.exe",
+    "sha256": "742ce0107f92d2bba31e25be3abb224f579f11bf67a6511bc5c7eaa2b5c6468e",
+    "notes": "Image search finds pictures much more reliably: the plain background around a shape (like the corners of a square snip around a circle) is ignored, and a few changed pixels no longer spoil a match. Pictures you already captured get this too."
   }
 }
