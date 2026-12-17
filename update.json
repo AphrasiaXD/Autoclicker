@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 17,
-    "versionName": "3.5",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/7d0a3d63be855d8309671798d53ace4fb93987dd/android/Autoclicker.apk",
-    "sha256": "28103cbdff2e0e151f525d4b2ab8d2a22dbc099667fb46155d9b974a33556a11",
-    "notes": "Image search: new Shape choice (Auto, Circle, Whole picture) so you can cut a captured picture to a circle. Searching is also much faster: it checks where the picture was last time first, rejects wrong spots sooner and uses all processor cores."
+    "versionCode": 18,
+    "versionName": "3.6",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/f141ace19f3a10d9df4586a4a71d8eec9075bdd0/android/Autoclicker.apk",
+    "sha256": "fe09946552748f65cb87d7155c95aec39c32896b1c522c34fe458477cadebdb2",
+    "notes": "Image search now also finds pictures in games that glow, animate or change size a little (shape match at 80-120%). Circle shape ignores the edge more."
   },
   "windows": {
-    "version": "90.9",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/7d0a3d63be855d8309671798d53ace4fb93987dd/windows/Autoclicker.exe",
-    "sha256": "77f986ba6b08a0038015308dd011a7caf585ad865fc53a8854bb1e3fe4549d53",
-    "notes": "Image search: new Shape choice (Auto, Circle, Whole picture) so you can cut a captured picture to a circle. Searching is also much faster: it checks where the picture was last time first, rejects wrong spots sooner and uses all processor cores."
+    "version": "91.0",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/f141ace19f3a10d9df4586a4a71d8eec9075bdd0/windows/Autoclicker.exe",
+    "sha256": "9dfd4df0c3caf261983aa4ff6089fd583ae4e2c4ff6b7f05ccb7d94ca5def8c7",
+    "notes": "Image search now also finds pictures in games that glow, animate or change size a little (shape match at 80-120%). Circle shape ignores the edge more."
   }
 }
