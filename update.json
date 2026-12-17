@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 14,
-    "versionName": "3.2",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/b54932c55bc5759648fbc28ae68f92249f860204/android/Autoclicker.apk",
-    "sha256": "95b8a0825f631eaf6a7bd2d3ef780be76d3e9405893084d95dd7e14ffcfa756e",
-    "notes": "Your chosen colour is now used everywhere: backgrounds, borders, text tints, gradients, the logo and the theme scenes follow it, and switching theme keeps your colour."
+    "versionCode": 15,
+    "versionName": "3.3",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/6035de11865cd3de617b739fc8a1150bd5a2633c/android/Autoclicker.apk",
+    "sha256": "d93bdf7f9a681ebd2c9dc06f19e7e0d142221d8080b5fe0c5b982e220ed55f23",
+    "notes": "Cleaner screens: removed the extra explanation texts (About tip, update info, page subtitles on Main/Options/Profiles/Appearance, background tint and theme descriptions, and the Start tip)."
   },
   "windows": {
-    "version": "90.6",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/b54932c55bc5759648fbc28ae68f92249f860204/windows/Autoclicker.exe",
-    "sha256": "99e5edcc4ee582143829e3dad8a64c47fda67ef2cd16e2473288ee276fca53c6",
-    "notes": "Your chosen colour is now used everywhere: backgrounds, borders, text tints, gradients, the logo and the theme scenes follow it, and switching theme keeps your colour."
+    "version": "90.7",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/6035de11865cd3de617b739fc8a1150bd5a2633c/windows/Autoclicker.exe",
+    "sha256": "639495740b9aa46abbdc2ba759e2532dcd8183d873330e930caeffb12a82503a",
+    "notes": "Cleaner screens: removed the extra explanation texts (About tip, update info, page subtitles on Main/Options/Profiles/Appearance, background tint and theme descriptions, and the Start tip)."
   }
 }
