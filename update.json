@@ -1,10 +1,10 @@
 {
   "android": {
-    "versionCode": 10,
-    "versionName": "2.8",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/main/android/Autoclicker.apk?v=10",
-    "sha256": "04b7615649665eb377463f62ce0a50ee1b20fd15d90873ef5dc8b46895115828",
-    "notes": "Six themes that look nothing alike (paper, green code, night sky, retro sunset, icy bubbles, neon). Colours now apply by themselves and stay. Mini overlay: X to close, arrow to shrink it to a running dot."
+    "versionCode": 11,
+    "versionName": "2.9",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/5f5998a21d59780a9cb7f56897dabbe68931c67b/android/Autoclicker.apk",
+    "sha256": "6a7a64a7a5e8ba39c74f42018d4bc03ac886bef80a2b34dad44897c92d1d1efd",
+    "notes": "Updates now arrive by themselves: checked when the app opens and every 10 minutes in the background."
   },
   "windows": {
     "version": "90.1",
