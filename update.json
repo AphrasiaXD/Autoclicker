@@ -1,0 +1,15 @@
+{
+  "android": {
+    "versionCode": 7,
+    "versionName": "2.5",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/main/android/Autoclicker.apk?v=7",
+    "sha256": "80679fc38e53b67bd77b674698bf981691a6d2ac73484844cdd31acd5db5cb27",
+    "notes": "Adds in-app updates."
+  },
+  "windows": {
+    "version": "90.1",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/main/windows/Autoclicker.exe?v=90.1",
+    "sha256": "f610dac33a502f60facf569ff998ba11ea5cb1e47111118f07cd2d5559698271",
+    "notes": "Adds in-app updates."
+  }
+}
