@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 12,
-    "versionName": "3.0",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/9f7bf6626e194f69980898edc27624f4991b63ea/android/Autoclicker.apk",
-    "sha256": "136b1b0dbadf9d4d6dc94e5ad51142d0c82119de2022acc853a65f72786fc75d",
-    "notes": "Mini overlay: a SETUP tab to change the settings of the chosen type (speed, tolerance, button, pick colour/picture/spot, rounds, random timing and more). The shrink arrow is now on the far left, and the small version shows only play/pause and X."
+    "versionCode": 13,
+    "versionName": "3.1",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/352eadc0ea1c8f193e36749a10a5a67fb272891f/android/Autoclicker.apk",
+    "sha256": "459b1290cff92f6be48336f9db4bf883957c78f2c47297c44a6e68a2c37e7446",
+    "notes": "Updates now have their own Version page in the menu. On the phone you can also swipe from left to right to open the menu."
   },
   "windows": {
-    "version": "90.4",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/9f7bf6626e194f69980898edc27624f4991b63ea/windows/Autoclicker.exe",
-    "sha256": "ee4ebe2d8d6f2ff959d60fd7660fd16de901e01dd90e839d8af626ff5b2bebef",
-    "notes": "Mini overlay: a SETUP tab to change the settings of the chosen type (speed, tolerance, button, pick colour/picture/spot, rounds, random timing and more). The shrink arrow is now on the far left, and the small version shows only play/pause and X."
+    "version": "90.5",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/352eadc0ea1c8f193e36749a10a5a67fb272891f/windows/Autoclicker.exe",
+    "sha256": "13ecee87cad998247bd1bbfd5c7f503294ccd7c9e617e08f04f135c0217ae7f7",
+    "notes": "Updates now have their own Version page in the menu. On the phone you can also swipe from left to right to open the menu."
   }
 }
