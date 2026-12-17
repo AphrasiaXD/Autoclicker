@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 16,
-    "versionName": "3.4",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/54c68ffe432086621058a16bea4719ae72662be9/android/Autoclicker.apk",
-    "sha256": "a458478b35b98e34c4689c2f98070439a519ed0372eddb8dc761305917c2fe35",
-    "notes": "Image search finds pictures much more reliably: the plain background around a shape (like the corners of a square snip around a circle) is ignored, and a few changed pixels no longer spoil a match. Pictures you already captured get this too."
+    "versionCode": 17,
+    "versionName": "3.5",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/7d0a3d63be855d8309671798d53ace4fb93987dd/android/Autoclicker.apk",
+    "sha256": "28103cbdff2e0e151f525d4b2ab8d2a22dbc099667fb46155d9b974a33556a11",
+    "notes": "Image search: new Shape choice (Auto, Circle, Whole picture) so you can cut a captured picture to a circle. Searching is also much faster: it checks where the picture was last time first, rejects wrong spots sooner and uses all processor cores."
   },
   "windows": {
-    "version": "90.8",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/54c68ffe432086621058a16bea4719ae72662be9/windows/Autoclicker.exe",
-    "sha256": "742ce0107f92d2bba31e25be3abb224f579f11bf67a6511bc5c7eaa2b5c6468e",
-    "notes": "Image search finds pictures much more reliably: the plain background around a shape (like the corners of a square snip around a circle) is ignored, and a few changed pixels no longer spoil a match. Pictures you already captured get this too."
+    "version": "90.9",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/7d0a3d63be855d8309671798d53ace4fb93987dd/windows/Autoclicker.exe",
+    "sha256": "77f986ba6b08a0038015308dd011a7caf585ad865fc53a8854bb1e3fe4549d53",
+    "notes": "Image search: new Shape choice (Auto, Circle, Whole picture) so you can cut a captured picture to a circle. Searching is also much faster: it checks where the picture was last time first, rejects wrong spots sooner and uses all processor cores."
   }
 }
