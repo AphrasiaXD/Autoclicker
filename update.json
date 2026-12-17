@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 18,
-    "versionName": "3.6",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/f141ace19f3a10d9df4586a4a71d8eec9075bdd0/android/Autoclicker.apk",
-    "sha256": "fe09946552748f65cb87d7155c95aec39c32896b1c522c34fe458477cadebdb2",
-    "notes": "Image search now also finds pictures in games that glow, animate or change size a little (shape match at 80-120%). Circle shape ignores the edge more."
+    "versionCode": 19,
+    "versionName": "3.7",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/8227d319ae264e774b9d2251e6b0c06dc7fbc25a/android/Autoclicker.apk",
+    "sha256": "0c92e8286c7d291dff05f5837c3ee7aec764ab5bcf31764487ccb008b62ae31c",
+    "notes": "Zoom and drag the selected picture on the Image page to choose exactly what is searched for. Scan rate per second is now on the Image page and in the mini HUD for image search."
   },
   "windows": {
-    "version": "91.0",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/f141ace19f3a10d9df4586a4a71d8eec9075bdd0/windows/Autoclicker.exe",
-    "sha256": "9dfd4df0c3caf261983aa4ff6089fd583ae4e2c4ff6b7f05ccb7d94ca5def8c7",
-    "notes": "Image search now also finds pictures in games that glow, animate or change size a little (shape match at 80-120%). Circle shape ignores the edge more."
+    "version": "91.1",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/8227d319ae264e774b9d2251e6b0c06dc7fbc25a/windows/Autoclicker.exe",
+    "sha256": "504a0c2417ddcc25ecc40eba35b07fd390466004ae6ddefcab0f38f4039ff53e",
+    "notes": "Zoom and drag the selected picture on the Image page to choose exactly what is searched for. Scan rate per second is now on the Image page and in the mini HUD for image search."
   }
 }
