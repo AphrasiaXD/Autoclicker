@@ -1,10 +1,10 @@
 {
   "android": {
-    "versionCode": 8,
-    "versionName": "2.6",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/main/android/Autoclicker.apk?v=8",
-    "sha256": "16a20f40330583369f2541ca58117e01dab1e180275d2c46cb599a482b20c0e6",
-    "notes": "Removed the 'What is different from the PC' text from About."
+    "versionCode": 9,
+    "versionName": "2.7",
+    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/main/android/Autoclicker.apk?v=9",
+    "sha256": "b93ac35a0735e2889965a8791c5f09ea4b6468840b956c9d693c369696750255",
+    "notes": "The mini overlay now has an expanding blade: tap it to pick the action type, start/stop, or open the app."
   },
   "windows": {
     "version": "90.1",
