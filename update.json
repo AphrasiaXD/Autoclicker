@@ -7,9 +7,9 @@
     "notes": "New themes, made from scratch: Neon HUD, Aurora and Silk follow your own colour. Marble, Lava, Rainy City, Sunset Sea, Deep Sea and Galaxy have their own fixed colours. Each new theme has a painted background with a light animation. The older themes are gone; if you used one, the app switches to Neon HUD."
   },
   "windows": {
-    "version": "92.2",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/5c520b096e6205da218626ba919f39205aa9c0d3/windows/Autoclicker.exe",
-    "sha256": "6248ee88580f36c74ec028f59813d76c2820200828728c80d8a7dcd8d442357f",
-    "notes": "New themes, made from scratch: Neon HUD, Aurora and Silk follow your own colour. Marble, Lava, Rainy City, Sunset Sea, Deep Sea and Galaxy have their own fixed colours. Each new theme has a painted background with a light animation. The older themes are gone; if you used one, the app switches to Neon HUD."
+    "version": "92.3",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/07c93f5095cc0a7eaa1f8021b418138beb8013b7/windows/Autoclicker.exe",
+    "sha256": "bbfca6041a203a23a873757c84afca29205758c7dd45ccd9a78df94ee4a823f5",
+    "notes": "Taking a picture from the screen now freezes the screen as soon as the picker opens, so buttons that come and go can't disappear while you drag the box."
   }
 }
