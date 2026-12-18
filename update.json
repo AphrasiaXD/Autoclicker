@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 24,
-    "versionName": "4.2",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/4ee4ff84dbaaca396e0fa43d6ed374611f6c8578/android/Autoclicker.apk",
-    "sha256": "a41df6184b197e25e6293e024a78ccc699962f6abb836e37186a7279a0523c37",
-    "notes": "Live green/red dot per picture, ring where it clicks (Options), start check for missing things, info tips, Undo after removing, quick profile switch on Main and in the mini HUD, one-line summary under Start."
+    "versionCode": 25,
+    "versionName": "4.3",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/fb79d45273e1ff6bc11a75ebff19098516b81238/android/Autoclicker.apk",
+    "sha256": "5729f2a49f8dce57921dcda4bce247ba2c145e81d86e86da71478d5e5aa77403",
+    "notes": "Cleaner screens: explanation texts under the sections are gone, the app speaks for itself."
   },
   "windows": {
-    "version": "91.6",
-    "url": "https://raw.githubusercontent.com/AphrasiaXD/autoclicker/4ee4ff84dbaaca396e0fa43d6ed374611f6c8578/windows/Autoclicker.exe",
-    "sha256": "0933003db5efff3bb7eb831dde442f00342a65087d875353cc22e008a1b353a1",
-    "notes": "Live green/red dot per picture, ring where it clicks (Options), start check for missing things, info tips, Undo after removing, quick profile switch on Main and in the mini HUD, one-line summary under Start."
+    "version": "91.7",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/fb79d45273e1ff6bc11a75ebff19098516b81238/windows/Autoclicker.exe",
+    "sha256": "e8bba747eb2a0c018c68345f87cc20595f85d2d4aa7c931c2fb342400493a1aa",
+    "notes": "Cleaner screens: explanation texts under the sections are gone, the app speaks for itself."
   }
 }
