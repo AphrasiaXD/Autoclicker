@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 28,
-    "versionName": "4.6",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/25bdc074fa7721dc737b3a7adf51deaddbe46aa7/android/Autoclicker.apk",
-    "sha256": "0c4be9b51bef118840f56b6ff499719f2280d1bdbac9c190e62d1ca0a32679f3",
-    "notes": "The mini overlay button now sits next to Start, and you can choose a key that turns the mini overlay on and off (on the phone: a volume button)."
+    "versionCode": 29,
+    "versionName": "4.7",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/b205fab3605b5f1d409db3ae6906b7032fef9c09/android/Autoclicker.apk",
+    "sha256": "4202f71c0d3dcfa945791671c156528a7da7edd95fc491a6190ce2b25e221dd1",
+    "notes": "Nine new themes. Blueprint, Dunes and Honeycomb follow your own colour. Sakura, Forest, Ember, Pop Art, Arcade and Graphite have their own fixed colours, so the colour settings are switched off while you use them. Each new theme has its own animated background."
   },
   "windows": {
-    "version": "92.0",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/8908b607568b21b366b440fc34a56742df1fa65f/windows/Autoclicker.exe",
-    "sha256": "d027ddf2b1c4d48e1c802f7bbfeaa3604d8bc7294f702e4568ef630682d6c87f",
-    "notes": "Clicking now works when the program you click is not maximised, for example on half of the screen next to Autoclicker: the program is brought to the front first so the click counts, and Autoclicker no longer blocks clicks or skips colours where it sits behind that program."
+    "version": "92.1",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/b205fab3605b5f1d409db3ae6906b7032fef9c09/windows/Autoclicker.exe",
+    "sha256": "8ab3b2a4332d1b91592f75586b71d0afe9a04f0ee1fad740733f8fb0d7175049",
+    "notes": "Nine new themes. Blueprint, Dunes and Honeycomb follow your own colour. Sakura, Forest, Ember, Pop Art, Arcade and Graphite have their own fixed colours, so the colour settings are switched off while you use them. Each new theme has its own animated background."
   }
 }
