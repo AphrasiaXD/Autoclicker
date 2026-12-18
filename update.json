@@ -1,10 +1,10 @@
 {
   "android": {
-    "versionCode": 25,
-    "versionName": "4.3",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/fb79d45273e1ff6bc11a75ebff19098516b81238/android/Autoclicker.apk",
-    "sha256": "5729f2a49f8dce57921dcda4bce247ba2c145e81d86e86da71478d5e5aa77403",
-    "notes": "Cleaner screens: explanation texts under the sections are gone, the app speaks for itself."
+    "versionCode": 26,
+    "versionName": "4.4",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/decda95c993942698e0ae74ac7274965118ab044/android/Autoclicker.apk",
+    "sha256": "e462c7c1c887461f27198790349cce6ed1295537e9a72724e5643f32c98fe4f4",
+    "notes": "Permissions stay on: fast scanning asks only once, a card to let the app run in the background so the phone doesn't switch the permission off, and an optional one-time PC step after which the app turns its permission back on by itself."
   },
   "windows": {
     "version": "91.7",
