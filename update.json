@@ -7,9 +7,9 @@
     "notes": "The mini overlay button now sits next to Start, and you can choose a key that turns the mini overlay on and off (on the phone: a volume button)."
   },
   "windows": {
-    "version": "91.9",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/25bdc074fa7721dc737b3a7adf51deaddbe46aa7/windows/Autoclicker.exe",
-    "sha256": "58a1f8efcb6b531ff7c5ca6c5a5d8db62225db3815daef0037348d4dc595a0dd",
-    "notes": "The mini overlay button now sits next to Start, and you can choose a key that turns the mini overlay on and off (on the phone: a volume button)."
+    "version": "92.0",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/8908b607568b21b366b440fc34a56742df1fa65f/windows/Autoclicker.exe",
+    "sha256": "d027ddf2b1c4d48e1c802f7bbfeaa3604d8bc7294f702e4568ef630682d6c87f",
+    "notes": "Clicking now works when the program you click is not maximised, for example on half of the screen next to Autoclicker: the program is brought to the front first so the click counts, and Autoclicker no longer blocks clicks or skips colours where it sits behind that program."
   }
 }
