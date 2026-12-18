@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 27,
-    "versionName": "4.5",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1306b8c6f17a4c3712c572a53ddcabd518a4aebb/android/Autoclicker.apk",
-    "sha256": "0da7c29ab9210466707916560f5878b89a7444249a1759e3fdc2211b94bed2fd",
-    "notes": "The mini overlay now has its own on/off button in the title bar, at the top right of the app. The switch under Options is gone."
+    "versionCode": 28,
+    "versionName": "4.6",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/25bdc074fa7721dc737b3a7adf51deaddbe46aa7/android/Autoclicker.apk",
+    "sha256": "0c4be9b51bef118840f56b6ff499719f2280d1bdbac9c190e62d1ca0a32679f3",
+    "notes": "The mini overlay button now sits next to Start, and you can choose a key that turns the mini overlay on and off (on the phone: a volume button)."
   },
   "windows": {
-    "version": "91.8",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1306b8c6f17a4c3712c572a53ddcabd518a4aebb/windows/Autoclicker.exe",
-    "sha256": "4dd9401d9430e488b5a47c00b3f24cb430fff62e8a5ff55835daa788b51da7cb",
-    "notes": "The mini overlay now has its own on/off button in the title bar, at the top right of the app. The switch under Options is gone."
+    "version": "91.9",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/25bdc074fa7721dc737b3a7adf51deaddbe46aa7/windows/Autoclicker.exe",
+    "sha256": "58a1f8efcb6b531ff7c5ca6c5a5d8db62225db3815daef0037348d4dc595a0dd",
+    "notes": "The mini overlay button now sits next to Start, and you can choose a key that turns the mini overlay on and off (on the phone: a volume button)."
   }
 }
