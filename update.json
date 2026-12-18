@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 30,
-    "versionName": "4.8",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/5c520b096e6205da218626ba919f39205aa9c0d3/android/Autoclicker.apk",
-    "sha256": "d674dbd75abed49522865aa4a1b58972b0bb92c6d1f6f5e52bc78772ad696908",
-    "notes": "New themes, made from scratch: Neon HUD, Aurora and Silk follow your own colour. Marble, Lava, Rainy City, Sunset Sea, Deep Sea and Galaxy have their own fixed colours. Each new theme has a painted background with a light animation. The older themes are gone; if you used one, the app switches to Neon HUD."
+    "versionCode": 31,
+    "versionName": "4.9",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1892659e94bf9bea7a1c6489783d0e013c5cc62c/android/Autoclicker.apk",
+    "sha256": "d98646baafe6895dd231fd7a2f2290344a4fdeb53d8ac471455a8c6be83a8b51",
+    "notes": "Easier to use: one set-up page per action with Advanced folded away, a Hotkeys page that warns about clashing keys (Windows), drag click points and the region on the screen, and bigger controls with START at the bottom on phones."
   },
   "windows": {
-    "version": "92.3",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/07c93f5095cc0a7eaa1f8021b418138beb8013b7/windows/Autoclicker.exe",
-    "sha256": "bbfca6041a203a23a873757c84afca29205758c7dd45ccd9a78df94ee4a823f5",
-    "notes": "Taking a picture from the screen now freezes the screen as soon as the picker opens, so buttons that come and go can't disappear while you drag the box."
+    "version": "92.4",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1892659e94bf9bea7a1c6489783d0e013c5cc62c/windows/Autoclicker.exe",
+    "sha256": "64b43e73d5eb21e65eb17a89766cb5e95a87fedefd017ed00bd2180a749753b9",
+    "notes": "Easier to use: one set-up page per action with Advanced folded away, a Hotkeys page that warns about clashing keys (Windows), drag click points and the region on the screen, and bigger controls with START at the bottom on phones."
   }
 }
