@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 26,
-    "versionName": "4.4",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/decda95c993942698e0ae74ac7274965118ab044/android/Autoclicker.apk",
-    "sha256": "e462c7c1c887461f27198790349cce6ed1295537e9a72724e5643f32c98fe4f4",
-    "notes": "Permissions stay on: fast scanning asks only once, a card to let the app run in the background so the phone doesn't switch the permission off, and an optional one-time PC step after which the app turns its permission back on by itself."
+    "versionCode": 27,
+    "versionName": "4.5",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1306b8c6f17a4c3712c572a53ddcabd518a4aebb/android/Autoclicker.apk",
+    "sha256": "0da7c29ab9210466707916560f5878b89a7444249a1759e3fdc2211b94bed2fd",
+    "notes": "The mini overlay now has its own on/off button in the title bar, at the top right of the app. The switch under Options is gone."
   },
   "windows": {
-    "version": "91.7",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/fb79d45273e1ff6bc11a75ebff19098516b81238/windows/Autoclicker.exe",
-    "sha256": "e8bba747eb2a0c018c68345f87cc20595f85d2d4aa7c931c2fb342400493a1aa",
-    "notes": "Cleaner screens: explanation texts under the sections are gone, the app speaks for itself."
+    "version": "91.8",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1306b8c6f17a4c3712c572a53ddcabd518a4aebb/windows/Autoclicker.exe",
+    "sha256": "4dd9401d9430e488b5a47c00b3f24cb430fff62e8a5ff55835daa788b51da7cb",
+    "notes": "The mini overlay now has its own on/off button in the title bar, at the top right of the app. The switch under Options is gone."
   }
 }
