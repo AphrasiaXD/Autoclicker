@@ -1,0 +1,27 @@
+# Publishes new builds without a manual step: a release pull request that Claude opens from a
+# claude/... branch of this repository is merged straight away with a merge commit (never squash,
+# because update.json links to the build commit by its hash). Nothing is checked out or run from the PR.
+name: Auto-merge releases
+
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, ready_for_review]
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge:
+    if: >-
+      startsWith(github.event.pull_request.head.ref, 'claude/') &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == 'AphrasiaXD' &&
+      !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge with a merge commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X PUT "repos/${{ github.repository }}/pulls/${{ github.event.pull_request.number }}/merge" -f merge_method=merge -f sha="${{ github.event.pull_request.head.sha }}"
