@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 29,
-    "versionName": "4.7",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/b205fab3605b5f1d409db3ae6906b7032fef9c09/android/Autoclicker.apk",
-    "sha256": "4202f71c0d3dcfa945791671c156528a7da7edd95fc491a6190ce2b25e221dd1",
-    "notes": "Nine new themes. Blueprint, Dunes and Honeycomb follow your own colour. Sakura, Forest, Ember, Pop Art, Arcade and Graphite have their own fixed colours, so the colour settings are switched off while you use them. Each new theme has its own animated background."
+    "versionCode": 30,
+    "versionName": "4.8",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/5c520b096e6205da218626ba919f39205aa9c0d3/android/Autoclicker.apk",
+    "sha256": "d674dbd75abed49522865aa4a1b58972b0bb92c6d1f6f5e52bc78772ad696908",
+    "notes": "New themes, made from scratch: Neon HUD, Aurora and Silk follow your own colour. Marble, Lava, Rainy City, Sunset Sea, Deep Sea and Galaxy have their own fixed colours. Each new theme has a painted background with a light animation. The older themes are gone; if you used one, the app switches to Neon HUD."
   },
   "windows": {
-    "version": "92.1",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/b205fab3605b5f1d409db3ae6906b7032fef9c09/windows/Autoclicker.exe",
-    "sha256": "8ab3b2a4332d1b91592f75586b71d0afe9a04f0ee1fad740733f8fb0d7175049",
-    "notes": "Nine new themes. Blueprint, Dunes and Honeycomb follow your own colour. Sakura, Forest, Ember, Pop Art, Arcade and Graphite have their own fixed colours, so the colour settings are switched off while you use them. Each new theme has its own animated background."
+    "version": "92.2",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/5c520b096e6205da218626ba919f39205aa9c0d3/windows/Autoclicker.exe",
+    "sha256": "6248ee88580f36c74ec028f59813d76c2820200828728c80d8a7dcd8d442357f",
+    "notes": "New themes, made from scratch: Neon HUD, Aurora and Silk follow your own colour. Marble, Lava, Rainy City, Sunset Sea, Deep Sea and Galaxy have their own fixed colours. Each new theme has a painted background with a light animation. The older themes are gone; if you used one, the app switches to Neon HUD."
   }
 }
