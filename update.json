@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 31,
-    "versionName": "4.9",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1892659e94bf9bea7a1c6489783d0e013c5cc62c/android/Autoclicker.apk",
-    "sha256": "d98646baafe6895dd231fd7a2f2290344a4fdeb53d8ac471455a8c6be83a8b51",
-    "notes": "Easier to use: one set-up page per action with Advanced folded away, a Hotkeys page that warns about clashing keys (Windows), drag click points and the region on the screen, and bigger controls with START at the bottom on phones."
+    "versionCode": 32,
+    "versionName": "5.0",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/cb3a2d4d217657868786094c5292c561aa9a2bf8/android/Autoclicker.apk",
+    "sha256": "f59072b674ce5f992745461f34924a1a49df64f9e2bc7494aa4c90370078eaff",
+    "notes": "Flames around the Speed slider: they grow bigger and hotter the faster you set it."
   },
   "windows": {
-    "version": "92.4",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1892659e94bf9bea7a1c6489783d0e013c5cc62c/windows/Autoclicker.exe",
-    "sha256": "64b43e73d5eb21e65eb17a89766cb5e95a87fedefd017ed00bd2180a749753b9",
-    "notes": "Easier to use: one set-up page per action with Advanced folded away, a Hotkeys page that warns about clashing keys (Windows), drag click points and the region on the screen, and bigger controls with START at the bottom on phones."
+    "version": "92.5",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/cb3a2d4d217657868786094c5292c561aa9a2bf8/windows/Autoclicker.exe",
+    "sha256": "b66df64ae1780276921db81c1639b2efe9bec78a09213716fde1f6736bf3681f",
+    "notes": "Flames around the Speed slider: they grow bigger and hotter the faster you set it."
   }
 }
