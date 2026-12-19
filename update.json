@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 43,
-    "versionName": "5.11",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/e81b3eca20bb58e409b0eb998aa45600eae100dc/android/Autoclicker.apk",
-    "sha256": "f0dec00d914e3fefd2be2679bda34361cbae9224de77d497671050d4326b5dec",
-    "notes": "The startup animation now matches your theme: it plays over the theme's own background picture and animation, in the theme's colours and line style, instead of a plain dark screen."
+    "versionCode": 42,
+    "versionName": "5.10",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/2ede9e44b3c5184d2cdca1f80ea2f78bbed8aa9e/android/Autoclicker.apk",
+    "sha256": "9a809b24583fb8272e9d6473bd41935b3f519953ed11610bed5764c527e32862",
+    "notes": "Calmer Speed slider: no glow and no Chill to Ludicrous names, and the speed number is in the theme's colour. The little icon in the mini HUD is gone."
   },
   "windows": {
-    "version": "93.4",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/e81b3eca20bb58e409b0eb998aa45600eae100dc/windows/Autoclicker.exe",
-    "sha256": "caab4d8012d8068e61df06ecfb19ce7f8dd6516fff31c13e41dfb9741cb07695",
-    "notes": "The startup animation now matches your theme: it plays over the theme's own background picture and animation, in the theme's colours and line style, instead of a plain dark screen."
+    "version": "93.3",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/2ede9e44b3c5184d2cdca1f80ea2f78bbed8aa9e/windows/Autoclicker.exe",
+    "sha256": "d1de8f42e1139a476725c4cb32bedf60fed5cac1b234e83668381e182ef6e0fb",
+    "notes": "Calmer Speed slider: no glow and no Chill to Ludicrous names, and the speed number is in the theme's colour. The little icon in the mini HUD is gone."
   }
 }
