@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 40,
-    "versionName": "5.8",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/06b69dc7aacda2ae266dc9d55ab79dfca211f82a/android/Autoclicker.apk",
-    "sha256": "116a044fdde0029630296760424f507c3a45316b15a2e28ac60c6269fe2e9c32",
-    "notes": "8 new themes: Terminal, Comic Pop, Firefly Forest, Old Map and Frost (fixed colours), plus Synthwave, Watercolour and Bokeh (follow your colour). Every theme now has its own font, and fixed themes no longer show the colour settings they can't use."
+    "versionCode": 41,
+    "versionName": "5.9",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/42bc705817339464110d2ff8bccf2efd5744022c/android/Autoclicker.apk",
+    "sha256": "4448af93155ac3ef35e6c05f72928a3bc0d3b8ff03cbf2e04ad5d49a55e6b766",
+    "notes": "The mini HUD now looks like its theme: the theme's own moving background behind see-through glass, its font, corners, border and a little theme sign. On Android the floating panel gets the same look."
   },
   "windows": {
-    "version": "93.1",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/06b69dc7aacda2ae266dc9d55ab79dfca211f82a/windows/Autoclicker.exe",
-    "sha256": "c3297856358d5ae95c92acd9f03627de0c1ee82e66e94186cc3c8c00a8f24641",
-    "notes": "8 new themes: Terminal, Comic Pop, Firefly Forest, Old Map and Frost (fixed colours), plus Synthwave, Watercolour and Bokeh (follow your colour). Every theme now has its own font, and fixed themes no longer show the colour settings they can't use."
+    "version": "93.2",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/42bc705817339464110d2ff8bccf2efd5744022c/windows/Autoclicker.exe",
+    "sha256": "60cbc03ac2f942d96111051d1af01fd87a2cdc5264e8bebc2be90241c7c15875",
+    "notes": "The mini HUD now looks like its theme: the theme's own moving background behind see-through glass, its font, corners, border and a little theme sign. On Android the floating panel gets the same look."
   }
 }
