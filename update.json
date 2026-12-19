@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 41,
-    "versionName": "5.9",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/42bc705817339464110d2ff8bccf2efd5744022c/android/Autoclicker.apk",
-    "sha256": "4448af93155ac3ef35e6c05f72928a3bc0d3b8ff03cbf2e04ad5d49a55e6b766",
-    "notes": "The mini HUD now looks like its theme: the theme's own moving background behind see-through glass, its font, corners, border and a little theme sign. On Android the floating panel gets the same look."
+    "versionCode": 42,
+    "versionName": "5.10",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/666f3ed2c0d3829d2ece5ddbee126e5d1ee2ec41/android/Autoclicker.apk",
+    "sha256": "6c1f5523806792f7da4fe4c09ad45283c0db27b597782caf23ed70bd854ec8d8",
+    "notes": "Pink Cat is now all about cats: a new background with a sleeping kitten, a ball of yarn and a wallpaper of cat faces and paw prints. Cat faces and paw prints float up instead of hearts, also on the Speed slider."
   },
   "windows": {
-    "version": "93.2",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/42bc705817339464110d2ff8bccf2efd5744022c/windows/Autoclicker.exe",
-    "sha256": "60cbc03ac2f942d96111051d1af01fd87a2cdc5264e8bebc2be90241c7c15875",
-    "notes": "The mini HUD now looks like its theme: the theme's own moving background behind see-through glass, its font, corners, border and a little theme sign. On Android the floating panel gets the same look."
+    "version": "93.3",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/666f3ed2c0d3829d2ece5ddbee126e5d1ee2ec41/windows/Autoclicker.exe",
+    "sha256": "5b84145369280619a14d5440eb036b7d7fabcd7b54f5fb9e07746c772e6dcf6b",
+    "notes": "Pink Cat is now all about cats: a new background with a sleeping kitten, a ball of yarn and a wallpaper of cat faces and paw prints. Cat faces and paw prints float up instead of hearts, also on the Speed slider."
   }
 }
