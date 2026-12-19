@@ -1,10 +1,10 @@
 {
   "android": {
-    "versionCode": 35,
-    "versionName": "5.3",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/bc8f3f9730221befc2cb059887dd02399423ba47/android/Autoclicker.apk",
-    "sha256": "a10145e18758a36afb9b75e59248c74ddac892d781ad2d47a73817e3d04c9b87",
-    "notes": "Faster and more accurate: the Speed setting is now matched exactly, picture search with several pictures is up to 8x faster, Fast scanning uses much less battery, and Click centre is quicker."
+    "versionCode": 36,
+    "versionName": "5.4",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1688e2799c34e433807a6837086d0974efac8b5d/android/Autoclicker.apk",
+    "sha256": "6c9b990a4d598b2bd988177fc3cce3c22cf449b194500cd7264214edf614aa35",
+    "notes": "The volume buttons no longer start or stop the autoclicker while music, a video or a call is playing: then they just change the volume."
   },
   "windows": {
     "version": "92.7",
