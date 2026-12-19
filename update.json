@@ -1,10 +1,10 @@
 {
   "android": {
-    "versionCode": 34,
-    "versionName": "5.2",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/d1ff66fc5f70839289cb05a312d0a816736965c7/android/Autoclicker.apk",
-    "sha256": "731709dbd21159515b387d355e8469a788991f4bffbe9110268aea32c2e97207",
-    "notes": "Realistic fire on the Speed slider: real flames above and a little below the bar, only up to the knob, growing as you go faster."
+    "versionCode": 35,
+    "versionName": "5.3",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/bc8f3f9730221befc2cb059887dd02399423ba47/android/Autoclicker.apk",
+    "sha256": "a10145e18758a36afb9b75e59248c74ddac892d781ad2d47a73817e3d04c9b87",
+    "notes": "Faster and more accurate: the Speed setting is now matched exactly, picture search with several pictures is up to 8x faster, Fast scanning uses much less battery, and Click centre is quicker."
   },
   "windows": {
     "version": "92.7",
