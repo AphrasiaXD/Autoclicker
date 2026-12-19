@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 36,
-    "versionName": "5.4",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1688e2799c34e433807a6837086d0974efac8b5d/android/Autoclicker.apk",
-    "sha256": "6c9b990a4d598b2bd988177fc3cce3c22cf449b194500cd7264214edf614aa35",
-    "notes": "The volume buttons no longer start or stop the autoclicker while music, a video or a call is playing: then they just change the volume."
+    "versionCode": 37,
+    "versionName": "5.5",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/73ffa19e855148eedf3dc1a14d1223f929dca1d5/android/Autoclicker.apk",
+    "sha256": "2eb8dc37fcf8374de6c8b4342bebb3fb6d0415c6735470cf3c5e430733a4a9b3",
+    "notes": "Picture search clicks the right spot: of all places that look like your picture, the best match is now chosen instead of the first one, and the loose search for game pictures is double-checked pixel by pixel."
   },
   "windows": {
-    "version": "92.7",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/d1ff66fc5f70839289cb05a312d0a816736965c7/windows/Autoclicker.exe",
-    "sha256": "da9630bfab87b3028191a24a9b5170888094d84e224104a10f357b097e152ffc",
-    "notes": "Realistic fire on the Speed slider: real flames above and a little below the bar, only up to the knob, growing as you go faster."
+    "version": "92.8",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/73ffa19e855148eedf3dc1a14d1223f929dca1d5/windows/Autoclicker.exe",
+    "sha256": "5770229e557d562ef6ef87b1b419ba6b81b05ac3df09689a23d7f2e13bae0da9",
+    "notes": "Picture search clicks the right spot: of all places that look like your picture, the best match is now chosen instead of the first one, and the loose search for game pictures is double-checked pixel by pixel."
   }
 }
