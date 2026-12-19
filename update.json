@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 33,
-    "versionName": "5.1",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/022466ecb95bf00d1f886dfd5a41188a546c356a/android/Autoclicker.apk",
-    "sha256": "e454a14f04dd525e49ddc44da9206508aed3fe30c39433772a8e20c949732093",
-    "notes": "The Speed slider stays put now, and the flames have their own space so they no longer cover the Speed label."
+    "versionCode": 34,
+    "versionName": "5.2",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/d1ff66fc5f70839289cb05a312d0a816736965c7/android/Autoclicker.apk",
+    "sha256": "731709dbd21159515b387d355e8469a788991f4bffbe9110268aea32c2e97207",
+    "notes": "Realistic fire on the Speed slider: real flames above and a little below the bar, only up to the knob, growing as you go faster."
   },
   "windows": {
-    "version": "92.6",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/022466ecb95bf00d1f886dfd5a41188a546c356a/windows/Autoclicker.exe",
-    "sha256": "5cfd2322e0e2472a2facc598f3b520d1477c903de0bf57422c8f30257e2c3a3f",
-    "notes": "The Speed slider stays put now, and the flames have their own space so they no longer cover the Speed label."
+    "version": "92.7",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/d1ff66fc5f70839289cb05a312d0a816736965c7/windows/Autoclicker.exe",
+    "sha256": "da9630bfab87b3028191a24a9b5170888094d84e224104a10f357b097e152ffc",
+    "notes": "Realistic fire on the Speed slider: real flames above and a little below the bar, only up to the knob, growing as you go faster."
   }
 }
