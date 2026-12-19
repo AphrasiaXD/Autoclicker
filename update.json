@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 42,
-    "versionName": "5.10",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/666f3ed2c0d3829d2ece5ddbee126e5d1ee2ec41/android/Autoclicker.apk",
-    "sha256": "6c1f5523806792f7da4fe4c09ad45283c0db27b597782caf23ed70bd854ec8d8",
-    "notes": "Pink Cat is now all about cats: a new background with a sleeping kitten, a ball of yarn and a wallpaper of cat faces and paw prints. Cat faces and paw prints float up instead of hearts, also on the Speed slider."
+    "versionCode": 43,
+    "versionName": "5.11",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/e81b3eca20bb58e409b0eb998aa45600eae100dc/android/Autoclicker.apk",
+    "sha256": "f0dec00d914e3fefd2be2679bda34361cbae9224de77d497671050d4326b5dec",
+    "notes": "The startup animation now matches your theme: it plays over the theme's own background picture and animation, in the theme's colours and line style, instead of a plain dark screen."
   },
   "windows": {
-    "version": "93.3",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/666f3ed2c0d3829d2ece5ddbee126e5d1ee2ec41/windows/Autoclicker.exe",
-    "sha256": "5b84145369280619a14d5440eb036b7d7fabcd7b54f5fb9e07746c772e6dcf6b",
-    "notes": "Pink Cat is now all about cats: a new background with a sleeping kitten, a ball of yarn and a wallpaper of cat faces and paw prints. Cat faces and paw prints float up instead of hearts, also on the Speed slider."
+    "version": "93.4",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/e81b3eca20bb58e409b0eb998aa45600eae100dc/windows/Autoclicker.exe",
+    "sha256": "caab4d8012d8068e61df06ecfb19ce7f8dd6516fff31c13e41dfb9741cb07695",
+    "notes": "The startup animation now matches your theme: it plays over the theme's own background picture and animation, in the theme's colours and line style, instead of a plain dark screen."
   }
 }
