@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 42,
-    "versionName": "5.10",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/2ede9e44b3c5184d2cdca1f80ea2f78bbed8aa9e/android/Autoclicker.apk",
-    "sha256": "9a809b24583fb8272e9d6473bd41935b3f519953ed11610bed5764c527e32862",
-    "notes": "Calmer Speed slider: no glow and no Chill to Ludicrous names, and the speed number is in the theme's colour. The little icon in the mini HUD is gone."
+    "versionCode": 43,
+    "versionName": "6.0",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/858bb6ed2da0c775765ec83dc0b1202e30a21bf9/android/Autoclicker.apk",
+    "sha256": "19ff6ff74277e23dd91285c4e505467a2c097ef5f962d14435a52cf2e9cbc95d",
+    "notes": "New themes: Japanese, Medieval, Black Hole, Forest Tribe and Racing. Every theme now starts in its own colour and you can change it (remembered per theme, with a Theme colour button to go back). The fixed themes are gone except Pink Cat, which you can now recolour too."
   },
   "windows": {
-    "version": "93.3",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/2ede9e44b3c5184d2cdca1f80ea2f78bbed8aa9e/windows/Autoclicker.exe",
-    "sha256": "d1de8f42e1139a476725c4cb32bedf60fed5cac1b234e83668381e182ef6e0fb",
-    "notes": "Calmer Speed slider: no glow and no Chill to Ludicrous names, and the speed number is in the theme's colour. The little icon in the mini HUD is gone."
+    "version": "94.0",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/858bb6ed2da0c775765ec83dc0b1202e30a21bf9/windows/Autoclicker.exe",
+    "sha256": "0c926ebf58356c68f007c3a5b806cbcf357351728080099f443d50b0aa548e29",
+    "notes": "New themes: Japanese, Medieval, Black Hole, Forest Tribe and Racing. Every theme now starts in its own colour and you can change it (remembered per theme, with a Theme colour button to go back). The fixed themes are gone except Pink Cat, which you can now recolour too."
   }
 }
