@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 39,
-    "versionName": "5.7",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1d69c634d47a6125c8672d409179aad67dd5dc1a/android/Autoclicker.apk",
-    "sha256": "4e27bde2706962d4e47bb9097d2d3af4c5a0b0e08c72c97d855521437750cb45",
-    "notes": "Every theme now has its own Speed slider effect: fire, lightning, northern lights, silk, gold glitter, rain, sun glints, bubbles, stars or hearts."
+    "versionCode": 40,
+    "versionName": "5.8",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/06b69dc7aacda2ae266dc9d55ab79dfca211f82a/android/Autoclicker.apk",
+    "sha256": "116a044fdde0029630296760424f507c3a45316b15a2e28ac60c6269fe2e9c32",
+    "notes": "8 new themes: Terminal, Comic Pop, Firefly Forest, Old Map and Frost (fixed colours), plus Synthwave, Watercolour and Bokeh (follow your colour). Every theme now has its own font, and fixed themes no longer show the colour settings they can't use."
   },
   "windows": {
-    "version": "93.0",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1d69c634d47a6125c8672d409179aad67dd5dc1a/windows/Autoclicker.exe",
-    "sha256": "0bb4e6aa7fc1358f993d5dd6f84d9dff3f3e988b2300f3fe6ed9e62fc2888a7d",
-    "notes": "Every theme now has its own Speed slider effect: fire, lightning, northern lights, silk, gold glitter, rain, sun glints, bubbles, stars or hearts."
+    "version": "93.1",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/06b69dc7aacda2ae266dc9d55ab79dfca211f82a/windows/Autoclicker.exe",
+    "sha256": "c3297856358d5ae95c92acd9f03627de0c1ee82e66e94186cc3c8c00a8f24641",
+    "notes": "8 new themes: Terminal, Comic Pop, Firefly Forest, Old Map and Frost (fixed colours), plus Synthwave, Watercolour and Bokeh (follow your colour). Every theme now has its own font, and fixed themes no longer show the colour settings they can't use."
   }
 }
