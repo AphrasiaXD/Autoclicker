@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 32,
-    "versionName": "5.0",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/cb3a2d4d217657868786094c5292c561aa9a2bf8/android/Autoclicker.apk",
-    "sha256": "f59072b674ce5f992745461f34924a1a49df64f9e2bc7494aa4c90370078eaff",
-    "notes": "Flames around the Speed slider: they grow bigger and hotter the faster you set it."
+    "versionCode": 33,
+    "versionName": "5.1",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/022466ecb95bf00d1f886dfd5a41188a546c356a/android/Autoclicker.apk",
+    "sha256": "e454a14f04dd525e49ddc44da9206508aed3fe30c39433772a8e20c949732093",
+    "notes": "The Speed slider stays put now, and the flames have their own space so they no longer cover the Speed label."
   },
   "windows": {
-    "version": "92.5",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/cb3a2d4d217657868786094c5292c561aa9a2bf8/windows/Autoclicker.exe",
-    "sha256": "b66df64ae1780276921db81c1639b2efe9bec78a09213716fde1f6736bf3681f",
-    "notes": "Flames around the Speed slider: they grow bigger and hotter the faster you set it."
+    "version": "92.6",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/022466ecb95bf00d1f886dfd5a41188a546c356a/windows/Autoclicker.exe",
+    "sha256": "5cfd2322e0e2472a2facc598f3b520d1477c903de0bf57422c8f30257e2c3a3f",
+    "notes": "The Speed slider stays put now, and the flames have their own space so they no longer cover the Speed label."
   }
 }
