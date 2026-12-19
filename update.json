@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 38,
-    "versionName": "5.6",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/06f0029cf49edd4f6519e043eb57caab04cf6ea0/android/Autoclicker.apk",
-    "sha256": "6d2adfc174adb44680f7448780b796d50b6fa5ebe58d2e272e320cdd9c88f881",
-    "notes": "New theme: Pink Cat. A sweet white cat with a pink bow, hearts floating up, and the cat blinks now and then."
+    "versionCode": 39,
+    "versionName": "5.7",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1d69c634d47a6125c8672d409179aad67dd5dc1a/android/Autoclicker.apk",
+    "sha256": "4e27bde2706962d4e47bb9097d2d3af4c5a0b0e08c72c97d855521437750cb45",
+    "notes": "Every theme now has its own Speed slider effect: fire, lightning, northern lights, silk, gold glitter, rain, sun glints, bubbles, stars or hearts."
   },
   "windows": {
-    "version": "92.9",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/06f0029cf49edd4f6519e043eb57caab04cf6ea0/windows/Autoclicker.exe",
-    "sha256": "ca92c6f35bb2e613e59bc1824794fb8cb3cc21adb6c8336ee572c03eeb4211ff",
-    "notes": "New theme: Pink Cat. A sweet white cat with a pink bow, hearts floating up, and the cat blinks now and then."
+    "version": "93.0",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/1d69c634d47a6125c8672d409179aad67dd5dc1a/windows/Autoclicker.exe",
+    "sha256": "0bb4e6aa7fc1358f993d5dd6f84d9dff3f3e988b2300f3fe6ed9e62fc2888a7d",
+    "notes": "Every theme now has its own Speed slider effect: fire, lightning, northern lights, silk, gold glitter, rain, sun glints, bubbles, stars or hearts."
   }
 }
