@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 43,
-    "versionName": "6.0",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/858bb6ed2da0c775765ec83dc0b1202e30a21bf9/android/Autoclicker.apk",
-    "sha256": "19ff6ff74277e23dd91285c4e505467a2c097ef5f962d14435a52cf2e9cbc95d",
-    "notes": "New themes: Japanese, Medieval, Black Hole, Forest Tribe and Racing. Every theme now starts in its own colour and you can change it (remembered per theme, with a Theme colour button to go back). The fixed themes are gone except Pink Cat, which you can now recolour too."
+    "versionCode": 44,
+    "versionName": "6.1",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/438426fe803d6567e55f53299ee68ebfe1d8309b/android/Autoclicker.apk",
+    "sha256": "e9ccb2dd76766da1e6cc02e81a53a66c30e37b51cb4fbf3f765aa8a294886895",
+    "notes": "Japanese, Medieval, Forest Tribe and Racing have new, more realistic backgrounds. Racing streaks now fly out of the track's vanishing point."
   },
   "windows": {
-    "version": "94.0",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/858bb6ed2da0c775765ec83dc0b1202e30a21bf9/windows/Autoclicker.exe",
-    "sha256": "0c926ebf58356c68f007c3a5b806cbcf357351728080099f443d50b0aa548e29",
-    "notes": "New themes: Japanese, Medieval, Black Hole, Forest Tribe and Racing. Every theme now starts in its own colour and you can change it (remembered per theme, with a Theme colour button to go back). The fixed themes are gone except Pink Cat, which you can now recolour too."
+    "version": "94.1",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/438426fe803d6567e55f53299ee68ebfe1d8309b/windows/Autoclicker.exe",
+    "sha256": "47ff25c36039985ecf18762b19eab865756db8e33df3c524ae281c045dcc8013",
+    "notes": "Japanese, Medieval, Forest Tribe and Racing have new, more realistic backgrounds. Racing streaks now fly out of the track's vanishing point."
   }
 }
