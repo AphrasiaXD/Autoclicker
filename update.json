@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 48,
-    "versionName": "6.5",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/8b647705e8e9805c212e283d7f29b0cf31816729/android/Autoclicker.apk",
-    "sha256": "d6cbfc2a2427785445d24ae02b42c1bcdfaec788c58f9918b60c626ed8d0851b",
-    "notes": "Removed the Japanese, Medieval, Forest Tribe and Racing themes. If you had one of them on, the app goes back to Neon HUD."
+    "versionCode": 49,
+    "versionName": "6.6",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/ae386f5a984aac98d19ce10d114d8d57d0dcf577/android/Autoclicker.apk",
+    "sha256": "36942e0e6e947c8e542b6b91625be08007c80070b79c48d613b2e07ceca616bf",
+    "notes": "Four new themes: Nebula, Underwater, Lava Lamp and Pastel Clouds. Each has its own painted background, animation, letters and Speed slider effect, and follows your colour."
   },
   "windows": {
-    "version": "94.5",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/8b647705e8e9805c212e283d7f29b0cf31816729/windows/Autoclicker.exe",
-    "sha256": "f7850fa22dec7c113c7c2acecbfffef4cbac5a5e62a5ddfc4816e3f9c63d4dd4",
-    "notes": "Removed the Japanese, Medieval, Forest Tribe and Racing themes. If you had one of them on, the app goes back to Neon HUD."
+    "version": "94.6",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/ae386f5a984aac98d19ce10d114d8d57d0dcf577/windows/Autoclicker.exe",
+    "sha256": "cf27706b4fe23a527547191682ce6ca83648dad7d86fa446fbc331faadd7c04c",
+    "notes": "Four new themes: Nebula, Underwater, Lava Lamp and Pastel Clouds. Each has its own painted background, animation, letters and Speed slider effect, and follows your colour."
   }
 }
