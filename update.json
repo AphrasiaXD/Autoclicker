@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 51,
-    "versionName": "6.8",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/516b5a8c8457dc19a7d3c2430606e040d3d0cd34/android/Autoclicker.apk",
-    "sha256": "31e705e5b1eb304d73ed0f346a51141e76a419180dd94c351b218144d5e2f74d",
-    "notes": "Two new themes, Thunderstorm and Sakura Night, replace Silk and Pastel Clouds (if you had one of those on, the app goes back to Neon HUD). Aurora, Synthwave, Nebula, Underwater and Lava Lamp have new, much more detailed backgrounds."
+    "versionCode": 52,
+    "versionName": "6.9",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/fd7b9a0e90ed28e3e8352f665ec8691db57aad92/android/Autoclicker.apk",
+    "sha256": "9cb1a5b4ba58e5b5bf76b6b3659dca60078143b26c4c3682d054ec3313a2ea9f",
+    "notes": "Two new themes, Glowing Mushrooms and Clockwork, replace Watercolour and Bokeh (if you had one of those on, the app goes back to Neon HUD)."
   },
   "windows": {
-    "version": "94.7",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/516b5a8c8457dc19a7d3c2430606e040d3d0cd34/windows/Autoclicker.exe",
-    "sha256": "3fa87a97ef72fcb3d9f357b9798a48cced6c64c480712ae3b8975a1b6ee6e868",
-    "notes": "Two new themes, Thunderstorm and Sakura Night, replace Silk and Pastel Clouds (if you had one of those on, the app goes back to Neon HUD). Aurora, Synthwave, Nebula, Underwater and Lava Lamp have new, much more detailed backgrounds."
+    "version": "94.8",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/fd7b9a0e90ed28e3e8352f665ec8691db57aad92/windows/Autoclicker.exe",
+    "sha256": "ad783acfa36f1a8b8ea9bd3f43754fc3c9d7368f0783031d3f313ff7d2d31602",
+    "notes": "Two new themes, Glowing Mushrooms and Clockwork, replace Watercolour and Bokeh (if you had one of those on, the app goes back to Neon HUD)."
   }
 }
