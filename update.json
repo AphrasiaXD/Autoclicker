@@ -1,10 +1,10 @@
 {
   "android": {
-    "versionCode": 49,
-    "versionName": "6.6",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/ae386f5a984aac98d19ce10d114d8d57d0dcf577/android/Autoclicker.apk",
-    "sha256": "36942e0e6e947c8e542b6b91625be08007c80070b79c48d613b2e07ceca616bf",
-    "notes": "Four new themes: Nebula, Underwater, Lava Lamp and Pastel Clouds. Each has its own painted background, animation, letters and Speed slider effect, and follows your colour."
+    "versionCode": 50,
+    "versionName": "6.7",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/d10cb2b0f495345413d9ff92f775a8d1c351be68/android/Autoclicker.apk",
+    "sha256": "386c581a7610779890f52164ebfc7aa8ae1d8f829710e903466e7efbae509228",
+    "notes": "Simpler pages: the colour picker is now a round colour wheel, the preset colours are gone, the Image page no longer has a Capture from screen button, and the volume-button note under the toggle key is removed."
   },
   "windows": {
     "version": "94.6",
