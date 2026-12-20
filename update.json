@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 44,
-    "versionName": "6.1",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/438426fe803d6567e55f53299ee68ebfe1d8309b/android/Autoclicker.apk",
-    "sha256": "e9ccb2dd76766da1e6cc02e81a53a66c30e37b51cb4fbf3f765aa8a294886895",
-    "notes": "Japanese, Medieval, Forest Tribe and Racing have new, more realistic backgrounds. Racing streaks now fly out of the track's vanishing point."
+    "versionCode": 45,
+    "versionName": "6.2",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/9944577103cb774e4bd021c471e391d44bef1c48/android/Autoclicker.apk",
+    "sha256": "0337f9e6d47529653e5caae11f1d7a324998acacd8db8aadf8d1dd1a919a28d5",
+    "notes": "Japanese, Medieval, Forest Tribe and Racing now use real high-resolution photos (Mount Fuji, Hohenzollern Castle, a Thai rainforest and Le Mans at night; photos from Wikimedia Commons, credits in the README)."
   },
   "windows": {
-    "version": "94.1",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/438426fe803d6567e55f53299ee68ebfe1d8309b/windows/Autoclicker.exe",
-    "sha256": "47ff25c36039985ecf18762b19eab865756db8e33df3c524ae281c045dcc8013",
-    "notes": "Japanese, Medieval, Forest Tribe and Racing have new, more realistic backgrounds. Racing streaks now fly out of the track's vanishing point."
+    "version": "94.2",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/9944577103cb774e4bd021c471e391d44bef1c48/windows/Autoclicker.exe",
+    "sha256": "a32a6090f97a4ad3779f9fd5ac41af90b4c26ac2a2c92b5ebf41943d84269d10",
+    "notes": "Japanese, Medieval, Forest Tribe and Racing now use real high-resolution photos (Mount Fuji, Hohenzollern Castle, a Thai rainforest and Le Mans at night; photos from Wikimedia Commons, credits in the README)."
   }
 }
