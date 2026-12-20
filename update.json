@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 50,
-    "versionName": "6.7",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/d10cb2b0f495345413d9ff92f775a8d1c351be68/android/Autoclicker.apk",
-    "sha256": "386c581a7610779890f52164ebfc7aa8ae1d8f829710e903466e7efbae509228",
-    "notes": "Simpler pages: the colour picker is now a round colour wheel, the preset colours are gone, the Image page no longer has a Capture from screen button, and the volume-button note under the toggle key is removed."
+    "versionCode": 51,
+    "versionName": "6.8",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/516b5a8c8457dc19a7d3c2430606e040d3d0cd34/android/Autoclicker.apk",
+    "sha256": "31e705e5b1eb304d73ed0f346a51141e76a419180dd94c351b218144d5e2f74d",
+    "notes": "Two new themes, Thunderstorm and Sakura Night, replace Silk and Pastel Clouds (if you had one of those on, the app goes back to Neon HUD). Aurora, Synthwave, Nebula, Underwater and Lava Lamp have new, much more detailed backgrounds."
   },
   "windows": {
-    "version": "94.6",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/ae386f5a984aac98d19ce10d114d8d57d0dcf577/windows/Autoclicker.exe",
-    "sha256": "cf27706b4fe23a527547191682ce6ca83648dad7d86fa446fbc331faadd7c04c",
-    "notes": "Four new themes: Nebula, Underwater, Lava Lamp and Pastel Clouds. Each has its own painted background, animation, letters and Speed slider effect, and follows your colour."
+    "version": "94.7",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/516b5a8c8457dc19a7d3c2430606e040d3d0cd34/windows/Autoclicker.exe",
+    "sha256": "3fa87a97ef72fcb3d9f357b9798a48cced6c64c480712ae3b8975a1b6ee6e868",
+    "notes": "Two new themes, Thunderstorm and Sakura Night, replace Silk and Pastel Clouds (if you had one of those on, the app goes back to Neon HUD). Aurora, Synthwave, Nebula, Underwater and Lava Lamp have new, much more detailed backgrounds."
   }
 }
