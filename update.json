@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 45,
-    "versionName": "6.2",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/9944577103cb774e4bd021c471e391d44bef1c48/android/Autoclicker.apk",
-    "sha256": "0337f9e6d47529653e5caae11f1d7a324998acacd8db8aadf8d1dd1a919a28d5",
-    "notes": "Japanese, Medieval, Forest Tribe and Racing now use real high-resolution photos (Mount Fuji, Hohenzollern Castle, a Thai rainforest and Le Mans at night; photos from Wikimedia Commons, credits in the README)."
+    "versionCode": 46,
+    "versionName": "6.3",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/ebced76a04c0b7fb6db05b577e82a332f7882fc6/android/Autoclicker.apk",
+    "sha256": "be61453e48802792c8200c494d1d7f0fc54cb01c90ffdce3e804f254e39ae6e8",
+    "notes": "Japanese, Medieval, Forest Tribe and Racing are repainted in a detailed game-art style: painterly, vivid and glowing instead of plain photos."
   },
   "windows": {
-    "version": "94.2",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/9944577103cb774e4bd021c471e391d44bef1c48/windows/Autoclicker.exe",
-    "sha256": "a32a6090f97a4ad3779f9fd5ac41af90b4c26ac2a2c92b5ebf41943d84269d10",
-    "notes": "Japanese, Medieval, Forest Tribe and Racing now use real high-resolution photos (Mount Fuji, Hohenzollern Castle, a Thai rainforest and Le Mans at night; photos from Wikimedia Commons, credits in the README)."
+    "version": "94.3",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/ebced76a04c0b7fb6db05b577e82a332f7882fc6/windows/Autoclicker.exe",
+    "sha256": "d7bae7304c1923741eef8313fa38f42579bd1023f8e39e548d5004e1818a9a6a",
+    "notes": "Japanese, Medieval, Forest Tribe and Racing are repainted in a detailed game-art style: painterly, vivid and glowing instead of plain photos."
   }
 }
