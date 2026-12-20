@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 52,
-    "versionName": "6.9",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/fd7b9a0e90ed28e3e8352f665ec8691db57aad92/android/Autoclicker.apk",
-    "sha256": "9cb1a5b4ba58e5b5bf76b6b3659dca60078143b26c4c3682d054ec3313a2ea9f",
-    "notes": "Two new themes, Glowing Mushrooms and Clockwork, replace Watercolour and Bokeh (if you had one of those on, the app goes back to Neon HUD)."
+    "versionCode": 53,
+    "versionName": "7.0",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/49bdb70605ae52823e78175171422c8cab74be3d/android/Autoclicker.apk",
+    "sha256": "5c60c5d34a69b470864802abf6845856399aa3ca63f9f5ece7096ceef3442f5b",
+    "notes": "The gears of the Clockwork theme now really turn, and gears that touch turn the other way with their teeth in each other."
   },
   "windows": {
-    "version": "94.8",
-    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/fd7b9a0e90ed28e3e8352f665ec8691db57aad92/windows/Autoclicker.exe",
-    "sha256": "ad783acfa36f1a8b8ea9bd3f43754fc3c9d7368f0783031d3f313ff7d2d31602",
-    "notes": "Two new themes, Glowing Mushrooms and Clockwork, replace Watercolour and Bokeh (if you had one of those on, the app goes back to Neon HUD)."
+    "version": "94.9",
+    "url": "https://raw.githubusercontent.com/aphrasiaxd/autoclicker/49bdb70605ae52823e78175171422c8cab74be3d/windows/Autoclicker.exe",
+    "sha256": "d2b529029be03f3e77b5ee5d83c79b59ee5af47571fccd5f4f72ecb3ab76d687",
+    "notes": "The gears of the Clockwork theme now really turn, and gears that touch turn the other way with their teeth in each other."
   }
 }
